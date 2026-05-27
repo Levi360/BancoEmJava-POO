@@ -1,0 +1,33 @@
+# Arquivos compilados (Bytecode)
+*.class
+*.log
+
+# Pastas de saída de compilação
+bin/
+out/
+target/
+
+# Arquivos de empacotamento
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Configurações do IntelliJ IDEA
+.idea/
+*.iml
+atlassian-ide-plugin.xml
+
+# Configurações do Eclipse
+.settings/
+.classpath
+.project
+
+# Configurações do VS Code
+.vscode/
+
+# Arquivos do Sistema Operacional
+Thumbs.db
+.DS_Store
